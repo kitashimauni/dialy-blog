@@ -230,6 +230,11 @@ article {
   margin-bottom: 12px;
 }
 
+/* 連続する本文の段落間に余白を設ける */
+article > p + p {
+  margin-top: 1em;
+}
+
 article ul,
 article ol {
   padding-left: 1.5em;
