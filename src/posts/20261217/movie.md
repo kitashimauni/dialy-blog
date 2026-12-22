@@ -1,5 +1,5 @@
 ---
-date: 2027-01-01T00:00:00Z
+date: 2026-12-20T00:00:00Z
 score: ""
 slug: movie
 tags:
